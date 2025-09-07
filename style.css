@@ -1,0 +1,34 @@
+.h1 {
+    text-align: center;
+    color: #e2b714;
+}
+
+#div {
+    font-size: x-large;
+    color: #646669; /* default gray for untyped */
+}
+
+html, body {
+    background-color: #323437;
+    font-family: monospace;
+}
+
+#input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* typing colors */
+.correct { color: white; }
+.wrong { color: #d1172d; }
+.pending { color: #646669; }
+
+/* cursor effect */
+.cursor {
+    border-left: 2px solid #e2b714;
+    animation: blink 1s step-start infinite;
+}
+@keyframes blink {
+    50% { border-color: transparent; }
+}
